@@ -1,0 +1,5 @@
+com\example\product\model\Product.class
+com\example\product\repository\ProductRepository.class
+com\example\product\config\DataLoader.class
+com\example\product\ProductApplication.class
+com\example\product\controller\ProductController.class
